@@ -1,3 +1,47 @@
+# Payment Gateway API Integration
+
+## Project Overview
+
+A payment gateway integration portfolio project focused on implementing and testing online payments using Stripe Checkout and Java.
+
+## Technology Stack
+
+- Java
+- Stripe Checkout API
+- REST APIs
+- HTML, CSS and JavaScript
+- JSON
+- Maven
+- Postman (planned API testing)
+- Git and GitHub
+
+## Payment Workflow
+
+1. Customer selects a product.
+2. Backend creates a Stripe Checkout session.
+3. Customer is redirected to the Stripe payment page.
+4. Stripe processes the test payment.
+5. The application handles payment results and webhook events.
+
+## Implementation and Learning Objectives
+
+- Payment gateway configuration
+- REST API integration and authentication
+- Webhook handling
+- Payment failure troubleshooting
+- API testing and validation
+- Technical documentation
+
+## Project Status
+
+Source imported successfully. Local configuration, customization and testing are pending.
+
+## Source and License
+
+Based on the official [Stripe Checkout sample](https://github.com/stripe-samples/checkout-one-time-payments). The original MIT license is retained.
+
+---
+
 # Accept payments with Stripe Checkout
 
 This sample shows you how to integrate with Stripe [Checkout](https://docs.stripe.com/checkout).
